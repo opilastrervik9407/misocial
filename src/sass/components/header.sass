@@ -1,0 +1,303 @@
+*
+    margin: 0
+    padding: 0
+    box-sizing: border-box
+
+.df
+    display: flex
+    align-items: center
+    gap:20px 
+ul
+    list-style: none
+
+.text_line
+    position: relative
+    width: fit-content
+    margin: auto
+
+    &::before
+        content: ''
+        position: absolute
+        top: 50%
+        left: -40px
+        transform: translateY(-50%)
+        display: block
+        width: 25px
+        height: 1px
+        background-color: #fff
+        +media(425px)
+            display: none
+    &::after
+        content: ''
+        position: absolute
+        top: 50%
+        right: -40px
+        transform: translateY(-50%)
+        display: block
+        width: 25px
+        height: 1px
+        background-color: #fff
+        +media(425px)
+            display: none
+    &.dark::before
+        background-color: #6e45e2
+    &.dark::after
+        background-color: #6e45e2
+
+header
+    display: flex
+    flex-direction: column
+    justify-content: space-between
+    padding: 50px 0
+    box-sizing: border-box
+    background: linear-gradient(-60deg, rgba(135, 211, 205, 0.62) 0%, rgba(109, 69, 225, 0.62) 100%), url("../img/headerbg.jpg") no-repeat center
+    background-size: cover
+    min-height: 100vh
+    +media(425px)
+        min-height: 80vh
+@media (max-width: 928px)
+    header
+        padding: 30px 0
+
+@media (max-width: 768px)
+    header
+        padding: 20px 0
+
+
+.logo
+    img
+        +media (660px)
+            display: none
+            
+.menu
+    display: flex
+    align-items: center
+    justify-content: space-between
+    padding: 0px 50px
+    margin-bottom: 200px
+    +media(656px)
+        margin-bottom: 20px
+    a
+        text-decoration: none
+        color: #fff
+        +media(900px)
+            color: #000
+    +media(700px)
+        margin-bottom: 0px
+
+.misocial
+    display: flex
+    text-transform: uppercase
+    font-size: 25px
+    letter-spacing: 5px
+    color: #fff
+    font-weight: bold
+    align-items: center
+    line-height: 29px
+    font-weight: 400
+    font-family: "Maven Pro"
+    +media(350px)
+        font-size: 20px
+        line-height: 25px
+
+
+.burger_menu 
+    top: 20px
+    right: 50px
+    z-index: 5
+    transition: 1s
+
+    label
+        display: none
+        flex-direction: column
+        justify-content: space-between
+        align-items: center
+        width: 40px
+        height: 36px
+        span
+            display: block
+            width: 100%
+            height: 3px
+            background: #fff
+        +media(900px)
+            display: flex
+
+    input:checked + label
+        span
+            background: #000
+
+    
+    input
+        display: none
+
+.main_menu
+    display: flex
+    +media(900px)
+        position: fixed
+        top: 0
+        right: -100%
+        height: 100vh
+        z-index: 4
+        width: 320px
+        align-items: center
+        justify-content: center
+        flex-direction: column
+        background: #fff
+        transition: 1s
+
+.header_menu
+    display: flex
+    gap: 25px
+    align-items: center
+    font-size: 12px
+    letter-spacing: 1px
+    line-height: 32px
+    text-transform: uppercase
+    color: #fff
+    font-weight: 400
+    font-family: "Maven Pro"
+    text-align: center
+    +media(900px)
+        align-items: center
+        flex-direction: column
+    a
+        position: relative
+        +media(900px)
+            color: #000
+        &::before
+            content: ""
+            display: block
+            position: absolute
+            bottom: -12px
+            left: 50%
+            transform: translateX(-50%)
+            transition: 0.3s
+            width: 0
+            height: 2px
+            background: #fff
+        &:hover::before
+            width: 120%
+
+.button
+    font-size: 12px
+    letter-spacing: 1px
+    text-transform: uppercase
+    color: #fff
+    font-weight: bold
+    font-family: "Maven Pro"
+    text-align: center
+    padding: 20px 33px
+    border: 2px solid #fff
+    border-radius: 25px
+    transition: 0.5s
+    &:hover
+        background: #fff
+        color: #8f5fb0
+        border: 2px solid #8f5fb0
+
+    +media(900px)
+        color: #000
+        border-color: #000
+
+.social_marketing 
+    margin: auto
+    margin-bottom: 181px
+
+    +media(900px)
+        max-width: 70%
+
+    +media(730px)
+        margin-bottom: 60px
+
+    +media(330px)
+        margin: 52px
+ 
+    p
+        font-size: 14px
+        letter-spacing: 1px
+        line-height: 32px
+        text-align: center
+        text-transform: uppercase
+        color: #fff
+        font-weight: 400
+        font-family: "Maven Pro"
+        +media(425px)
+            line-height: 15px
+            font-size: 13px
+
+    h1
+        padding: 40px 0px 20px
+        font-size: 86px
+        letter-spacing: -3px
+        line-height: 72px
+        color: #fff
+        font-weight: bold
+        font-family: "Maven Pro"
+        text-align: center
+        +media(768px)
+            font-size: 60px
+            padding: 15px 0px 10px
+            
+        +media(425px)
+            padding: 22px 0px 13px
+            line-height: 60px
+        +media(510px)
+            font-size: 50px
+            padding: 5px 0px 2px
+            line-height: 112px
+            align-items: center
+
+        +media(460px)
+            font-size: 43px
+            padding: 3px 0px 1px
+            line-height: 112px
+            align-items: center
+        
+        +media(350px)
+            font-size: 40px
+         
+    h2 
+        max-width: 400px
+        margin: auto
+        font-size: 16px
+        line-height: 28px
+        color: #fff
+        font-weight: 400
+        font-family: "Maven Pro"
+        text-align: center
+        +media(400px)
+           font-size: 13px  
+           line-height: 25px 
+           font-weight: bold  
+        +media(350px) 
+            font-size: 13px
+            line-height: 25px
+            font-weight: 600  
+        +media(325px)
+            font-size: 12px
+            line-height: 25px
+            font-weight: 700
+        
+.border
+    align-items: center
+    justify-content: center
+    margin: auto
+    width: 64px
+    height: 64px
+    border-radius: 32px
+    filter: drop-shadow(0 0 10.5px rgba(204,204,223,0.5))
+    background-color: #ffffff
+    border: 2px solid #fff
+    transition: 0.3s
+    +media(335px)
+        width: 55px
+        height: 55px
+    &:hover
+        border: 2px solid #8f5fb0 
+        +media(730px)
+            width: 54px
+            height: 54px
+            border-radius: 32px
+        +media(470px)
+            margin-bottom: 20px
+            

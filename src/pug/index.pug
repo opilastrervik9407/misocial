@@ -1,0 +1,39 @@
+doctype html
+html(lang="uk")
+    head
+        meta(charset="UTF-8")
+        meta(http-equiv="X-UA-Compatible", content="IE=edge")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400..900&display=swap" rel="stylesheet">
+        link(rel="stylesheet", href="css/styles.css")
+        title ЗМІНИ ЦЕ!!!
+
+    body 
+        include helpers/vars.pug
+        include helpers/mixins.pug
+        include helpers/svg_sprite.html
+
+        include components/header.pug
+
+        main 
+            section.section_plan 
+                .plan
+                    p.text_line.dark.section_name misocial
+                    h2.section_title Select a Plan
+                    p.section_description Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut.
+                .select_plan
+                    +plan('img/MoonLander.png', "free plan",'personal','0','/month', ' Lorem ipsum dolor sit amet. sed do eiusmod tempor incididunt ut. Labore et dolore magna aliqua. quis nostrud exercitation ullamco laboris. Ea commodo consequat.', "#", "select plan")
+                    +plan('img/Space Rover.png', "space rover", 'personal','29','/month', ' Lorem ipsum dolor sit amet. sed do eiusmod tempor incididunt ut. Labore et dolore magna aliqua. quis nostrud exercitation ullamco laboris. Ea commodo consequat.', "#", "select plan")
+                    +plan('img/Spaceship.png', "space ship", 'personal','49','/month', ' Lorem ipsum dolor sit amet. sed do eiusmod tempor incididunt ut. Labore et dolore magna aliqua. quis nostrud exercitation ullamco laboris. Ea commodo consequat.', "#", "select plan")
+            section.map
+                .control_data
+                    p.text_marketing SOCIAL MARKETING & ANALYTICS 
+                    h2.text_date Take control of your data
+                    div.buttons 
+                       a.get_started(href="#") get started
+                       a.explore_features(href="#") explore features
+
+        include components/footer.pug
+        <script src="js/scripts.js"></script>

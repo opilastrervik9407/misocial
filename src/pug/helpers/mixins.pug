@@ -1,0 +1,41 @@
+mixin plan(img, alt_text, type, price, period, description, link, link_text)
+   .astronomia_card
+      img.card_img(src=img, alt=alt_text)
+      h3.card_type= type
+      p.price_p
+         sup $
+         span.price= price
+         span.period= period
+      p.description= description
+      a.card_button(href=link) #{link_text}
+
+mixin menu()
+   .menu
+      .logo.df 
+         img(src="img/Symbol.png", alt="logo") 
+         p.misocial misocial
+        
+      
+      .burger_menu#burger_menu
+         input(type="checkbox")#burger_menu_input
+         label(for="burger_menu_input") 
+            span
+            span
+            span
+      nav.df.main_menu#menu
+         ul.header_menu
+            li
+               a(href="#") Home
+            li
+               a(href="#") Why MISOCIAL 
+            li
+               a(href="#") Features  
+            li
+               a(href="#") Articles   
+            li
+               a(href="#") Pricing
+
+         a(href="#").button get started
+
+
+         

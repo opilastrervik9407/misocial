@@ -1,0 +1,70 @@
+footer
+    .burger_menu
+        z-index: 1
+        span
+            background: #000
+    .menu
+        width: calc(100% -  100px)
+        padding: 50px 0px 30px
+        margin: auto
+        border-bottom: 0.5px solid #bdbdc2
+
+        .misocial
+            color: #37374a
+            font-weight: bold
+
+        a
+            color: #6a6a77
+            &:hover
+                color: #756edc
+
+        .button
+            background-color: #6e45e2
+            border: 2px solid #6e45e2
+            color: #fff
+            &:hover
+                background: #fff
+                color: #6e45e2
+    .impressions
+        font-size: 14px
+        line-height: 19px
+        padding: 35px 0 26px
+        color: #6a6a77
+        font-weight: 400
+        font-family: "Maven Pro"
+        +media(768px)
+            font-size: 10px
+            line-height: 15px
+        +media(425px)
+            font-size: 16px
+            line-height: 19px
+
+
+    
+    .footer_menu
+        display: flex
+        justify-content: space-between
+        align-items: center
+        width: calc( 100% - 100px )
+        margin: auto
+        +media(425px)
+            display: flex
+            flex-direction: column
+            text-align: center
+
+    .social_container
+        display: flex
+        gap: 15px
+        
+
+    .soc
+        text-decoration: none
+        .icon
+            width: 16px
+            height: 16px
+            +media(425px)
+                width: 20px
+                height: 20px
+            
+
+    

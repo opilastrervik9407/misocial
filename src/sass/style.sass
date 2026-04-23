@@ -1,0 +1,342 @@
+@import helpers/vars
+@import helpers/mixins
+@import  components/header
+
+.hidden
+    display: none
+
+.section_plan
+    padding-top: 120px
+    margin-bottom: 120px
+    +media(730px)
+        padding-top: 70px
+        margin-bottom: 70px
+
+.plan
+    width: 23%
+    margin: auto
+    +media(1450px)
+        width: 35%
+    +media(768px)
+        width: 50%
+    +media(550px)
+            width: 70%
+
+.section_name
+    font-size: 14px
+    letter-spacing: 1px
+    line-height: 32px
+    text-transform: uppercase
+    color: #9fa4af
+    font-weight: 400
+    font-family: "Maven Pro"
+
+.section_title
+    font-size: 60px
+    letter-spacing: -2px
+    line-height: 72px
+    color: #4f4f6f
+    font-weight: 400
+    font-family: "Maven Pro"
+    text-align: center
+    +media(768px)
+        font-size: 35px
+        line-height: 62px
+            
+.section_description 
+    font-size: 16px
+    line-height: 28px
+    color: #9fa4af
+    font-weight: 400
+    font-family: "Maven Pro"
+    text-align: center
+    +media(730px)
+        font-size: 13px
+        line-height: 30px
+
+
+.select_plan
+    display: flex
+    justify-content: space-between
+    flex-wrap: wrap
+    gap: 30px
+    padding-top: 100px
+    max-width: 1420px
+    margin: auto
+    +media(1450px)
+        align-items: center
+        justify-content: center
+    +media(730px)
+        padding-top: 30px
+
+    .astronomia_card
+        display: flex
+        text-align: center
+        justify-content: center
+        align-items: center
+        flex-direction: column
+        width: 30%
+        min-width: 400px
+        padding: 66px 70px 
+        border-radius: 30px
+        background-color: #ffffff
+        border: 1px solid #d7dbe8
+        transition: 0.5s
+        &:hover
+            filter: drop-shadow(0 0 46px rgba(204,204,223,0.71))
+            transform: translateY(-10px)
+        +media(403px)
+            padding: 25px 15px
+
+        +media(768px)
+            width: 50%
+
+        +media(660px)
+            min-width: 350px
+
+        +media(470px)
+            padding: 40px 50px
+
+        +media(425px)
+            min-width: 265px
+
+        .card_img
+            display: block
+            width: 108px
+            margin: auto
+            +media(340px)
+                width: 80px
+
+    
+        .card_type
+            font-size: 14px
+            letter-spacing: 1px
+            padding-top: 45px
+            line-height: 32px
+            text-transform: uppercase
+            color: #9fa4af
+            font-weight: bold
+            font-family: "Maven Pro"
+            text-align: center
+            +media(470px)
+                padding-top: 10px
+
+        .price_p
+            color: #4f4f6f
+            text-align: center
+            +media(450px)
+                margin-bottom: 15px
+            sup
+                font-size: 16px
+                vertical-align: top
+            .price
+                font-size: 60px
+                letter-spacing: -2px
+                color: #4f4f6f
+                font-weight: 400
+                +media(330px)
+                    font-size: 45px
+            .period
+                font-size: 30px
+
+
+        .description
+            font-size: 16px
+            line-height: 28px
+            color: #9fa4af
+            font-weight: 400
+            font-family: "Maven Pro"
+            text-align: center
+            padding-bottom: 55px
+            +media(470px)
+                padding-bottom: 30px
+                font-size: 15px
+                line-height: 25px
+            +media(350px)
+                font-size: 13px
+                line-height: 20px
+
+ 
+    .card_button
+        display: block
+        width: 190px
+        padding: 20px 0px 
+        border-radius: 25px
+        filter: drop-shadow(0 0 10.5px rgba(204,204,223,0.5))
+        background-color: #ffffff
+        border: 1px solid #d7dbe8
+        font-size: 12px
+        letter-spacing: 1px
+        text-transform: uppercase
+        transition: 0.5s
+        color: #c2c9db
+        font-weight: 400
+        font-family: "Maven Pro"
+        text-align: center
+        text-decoration: none  
+        &:hover
+            background: #6e45e2
+            color: #fff
+                
+        +media(1430px)
+            .card_button
+                padding: 10px 20px
+                width: 10%
+
+.map
+    background: linear-gradient(-60deg, rgba(135, 211, 205, 0.62) 0%, rgba(109, 69, 225, 0.62) 100%), url("../img/world.jpg") no-repeat 100%
+    background-size: cover
+    .control_data
+        text-align: center
+        padding-bottom: 186px
+        +media(330px)
+            padding-bottom: 50px
+        .text_marketing
+            padding-top: 178px
+            font-size: 14px
+            letter-spacing: 1px
+            line-height: 32px
+            text-transform: uppercase
+            color: #fff
+            font-weight: 400
+            font-family: "Maven Pro"
+            +media(330px)
+                padding-top: 60px
+        .text_date
+            font-size: 60px
+            margin-top: 24px
+            letter-spacing: -2px
+            line-height: 72px
+            color: #fff
+            font-weight: bold
+            font-family: "Maven Pro"
+            text-align: center
+            +media(320px)
+                line-height: 55px
+                font-size:  40px
+
+.buttons
+    display: flex
+    justify-content: center
+    gap: 10px
+
+    +media(330px)
+        flex-direction: column
+        align-items: center
+        gap: 0px
+
+.get_started
+    display: block
+    width: 190px
+    padding: 20px 0px
+    border-radius: 25px
+    filter: drop-shadow(0 0 10.5px rgba(204,204,223,0.5))
+    background-color: #ffffff
+    border: 1px solid #d7dbe8
+    font-size: 12px
+    letter-spacing: 1px
+    margin-top: 76px
+    text-transform: uppercase
+    transition: 0.5s
+    color: #c2c9db
+    font-weight: 400
+    font-family: "Maven Pro"
+    text-align: center
+    text-decoration: none
+    &:hover
+        background: #6e45e2
+        color: #fff
+    +media(330px)
+        margin-top: 35px
+        
+
+.explore_features
+    display: block
+    width: 190px
+    padding: 20px 0px
+    border-radius: 25px
+    filter: drop-shadow(0 0 10.5px rgba(204,204,223,0.5))
+    background-color: #ffffff
+    border: 1px solid #d7dbe8
+    font-size: 12px
+    letter-spacing: 1px
+    margin-top: 76px
+    text-transform: uppercase
+    transition: 0.5s
+    color: #c2c9db
+    font-weight: 400
+    font-family: "Maven Pro"
+    text-align: center
+    text-decoration: none  
+    &:hover
+        background: #6e45e2
+        color: #fff    
+        +media(730px)
+            .explore_features
+                width: 140px
+        +media(400px)
+            .explore_features
+                width: 110px
+        +media(330px)
+            .explore_features
+                 margin: 30px
+
+             
+.mi_social
+    font-size: 30px
+    letter-spacing: 6px
+    line-height: 29px
+    color: #37374a
+    font-weight: bold
+    font-family: "Maven Pro"
+    text-transform: uppercase
+
+.main_li
+    display: flex
+    gap: 25px
+    align-items: center
+    font-size: 12px
+    letter-spacing: 1px
+    line-height: 32px
+    text-transform: uppercase
+    text-decoration: none
+    color: #fff
+    font-weight: 400
+    font-family: "Maven Pro"
+    text-align: center
+    a
+        position: relative
+
+        &::before
+            content: ""
+            display: block
+            position: absolute
+            bottom: -12px
+            left: 50%
+            transform: translateX(-50%)
+            transition: 0.3s
+            width: 0
+            height: 2px
+        
+        &:hover::before
+            width: 120%
+
+.button
+    font-size: 12px
+    letter-spacing: 1px
+    text-transform: uppercase
+    color: #fff
+    font-weight: bold
+    font-family: "Maven Pro"
+    text-align: center
+    padding: 20px 33px
+    border: 2px solid #fff
+    border-radius: 25px
+    transition: 0.5s
+    &:hover
+        background: #fff
+        color: #8f5fb0
+
+.logo2 img
+    padding: 50px 17px
+@import  components/footer
